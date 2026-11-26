@@ -1,9 +1,11 @@
-# Hollow Knight and Silksong
+<h1 align="center">Hollow Knight and Silksong obsidian theme</h1>
 
-[![Get the plugin](https://img.shields.io/badge/Get_the-companion_plugin-9fd3ff)](https://github.com/abdullahhasan42/hollow-knight-and-silksong-plugin)
-![Version](https://img.shields.io/badge/version-1.0.0-d8b25a)
-![Obsidian](https://img.shields.io/badge/Obsidian-1.5.8%2B-7c3aed)
-![License](https://img.shields.io/badge/license-MIT-lightgrey)
+<p align="center">
+<a href="https://github.com/abdullahhasan42/hollow-knight-and-silksong-plugin"><img src="https://img.shields.io/badge/Get_the-companion_plugin-c8963c" alt="Get the companion plugin"></a>
+<img src="https://img.shields.io/badge/version-1.0.0-d6283a" alt="Version 1.0.0">
+<img src="https://img.shields.io/badge/Obsidian-1.5.8%2B-7c3aed" alt="Obsidian 1.5.8+">
+<img src="https://img.shields.io/badge/license-MIT-lightgrey" alt="MIT license">
+</p>
 
 A dark, ornate Obsidian theme inspired by the two kingdoms of Hollow Knight and Silksong. **Hallownest** is void black, pale bone and blue soul light. **Pharloom** is dark lacquer, crimson silk and bell gold. Switch between them in one click.
 
