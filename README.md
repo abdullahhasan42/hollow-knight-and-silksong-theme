@@ -206,3 +206,5 @@ The code, ornaments and icons are MIT licensed, see [LICENSE](LICENSE). The orna
 
 > [!WARNING]
 > This is an unofficial fan project, made because the author loves these games. It is not affiliated with or endorsed by Team Cherry.
+
+<img src="https://hits.sh/github.com/abdullahhasan42/hollow-knight-and-silksong-theme.svg" width="1" height="1" alt="" />
